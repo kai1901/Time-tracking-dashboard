@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+  <title>Frontend Mentor | Time tracking dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="dashboard">
+    <div class="container">
+      <section class="profile-card">
+        <div class="profile-card-top">
+          <img src="./images/image-jeremy.png" alt="Jeremy Robson" class="profile-card-avatar">
+          <div class="profile-card-text">
+            <p class="profile-card-label">Report for</p>
+            <h1 class="profile-card-name">Jeremy Robson</h1>
+          </div>  
+        </div>
+
+        <nav class="profile-card-options">
+          <ul class="profile-card-list">
+            <li class="profile-card-item">
+              <button class="profile-card-btn" type="button">Daily</button>
+            </li>
+            <li class="profile-card-item">
+              <button class="profile-card-btn profile-card-btn-active" type="button">Weekly</button>
+            </li>
+            <li class="profile-card-item">
+              <button class="profile-card-btn" type="button">Monthly</button>
+            </li>
+          </ul>
+        </nav>
+      </section>
+
+      <div class="activities-grid">
+        <article class="card card-work">
+          <div class="card-banner">
+            <img src="./images/icon-work.svg" alt="" aria-hidden="true">
+          </div>
+          <div class="card-main">
+            <div class="card-header">
+              <h2 class="card-title">Work</h2>
+              <button class="card-menu" aria-label="More options">
+                <svg width="21" height="5" xmlns="http://www.w3.org/2000/svg"><path d="M2.5 0a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5Zm8 0a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5Zm8 0a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5Z" fill="#BBC0FF" fill-rule="evenodd"/></svg>
+              </button>
+            </div>
+            <div class="card-status">
+              <p class="card-current">32hrs</p>
+              <p class="card-previous">Last Week - 36hrs</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="card card-play">
+          <div class="card-banner">
+            <img src="./images/icon-play.svg" alt="" aria-hidden="true">
+          </div>
+          <div class="card-main">
+            <div class="card-header">
+              <h2 class="card-title">Play</h2>
+              <button class="card-menu" aria-label="More options">
+                <svg width="21" height="5" xmlns="http://www.w3.org/2000/svg"><path d="M2.5 0a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5Zm8 0a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5Zm8 0a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5Z" fill="#BBC0FF" fill-rule="evenodd"/></svg>
+              </button>
+            </div>
+            <div class="card-status">
+              <p class="card-current">10hrs</p>
+              <p class="card-previous">Last Week - 8hrs</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="card card-study">
+          <div class="card-banner">
+            <img src="./images/icon-study.svg" alt="" aria-hidden="true">
+          </div>
+          <div class="card-main">
+            <div class="card-header">
+              <h2 class="card-title">Study</h2>
+              <button class="card-menu" aria-label="More options">
+                <svg width="21" height="5" xmlns="http://www.w3.org/2000/svg"><path d="M2.5 0a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5Zm8 0a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5Zm8 0a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5Z" fill="#BBC0FF" fill-rule="evenodd"/></svg>
+              </button>
+            </div>
+            <div class="card-status">
+              <p class="card-current">4hrs</p>
+              <p class="card-previous">Last Week - 7hrs</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="card card-exercise">
+          <div class="card-banner">
+            <img src="./images/icon-exercise.svg" alt="" aria-hidden="true">
+          </div>
+          <div class="card-main">
+            <div class="card-header">
+              <h2 class="card-title">Exercise</h2>
+              <button class="card-menu" aria-label="More options">
+                <svg width="21" height="5" xmlns="http://www.w3.org/2000/svg"><path d="M2.5 0a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5Zm8 0a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5Zm8 0a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5Z" fill="#BBC0FF" fill-rule="evenodd"/></svg>
+              </button>
+            </div>
+            <div class="card-status">
+              <p class="card-current">4hrs</p>
+              <p class="card-previous">Last Week - 5hrs</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="card card-social">
+          <div class="card-banner">
+            <img src="./images/icon-social.svg" alt="" aria-hidden="true">
+          </div>
+          <div class="card-main">
+            <div class="card-header">
+              <h2 class="card-title">Social</h2>
+              <button class="card-menu" aria-label="More options">
+                <svg width="21" height="5" xmlns="http://www.w3.org/2000/svg"><path d="M2.5 0a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5Zm8 0a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5Zm8 0a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5Z" fill="#BBC0FF" fill-rule="evenodd"/></svg>
+              </button>
+            </div>
+            <div class="card-status">
+              <p class="card-current">5hrs</p>
+              <p class="card-previous">Last Week - 10hrs</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="card card-self-card">
+          <div class="card-banner">
+            <img src="./images/icon-self-care.svg" alt="" aria-hidden="true">
+          </div>
+          <div class="card-main">
+            <div class="card-header">
+              <h2 class="card-title">Self Care</h2>
+              <button class="card-menu" aria-label="More options">
+                <svg width="21" height="5" xmlns="http://www.w3.org/2000/svg"><path d="M2.5 0a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5Zm8 0a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5Zm8 0a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5Z" fill="#BBC0FF" fill-rule="evenodd"/></svg>
+              </button>
+            </div>
+            <div class="card-status">
+              <p class="card-current">2hrs</p>
+              <p class="card-previous">Last Week - 2hrs</p>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

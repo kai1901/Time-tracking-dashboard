@@ -1,0 +1,206 @@
+:root{
+  --blue: hsl(246, 80%, 60%);
+  --work: hsl(15, 100%, 70%);
+  --play: hsl(195, 74%, 62%);
+  --study: hsl(348, 100%, 68%);
+  --exercise: hsl(145, 58%, 55%);
+  --social: hsl(264, 64%, 52%);
+  --self-care: hsl(43, 84%, 65%);
+
+  --bg: hsl(226, 43%, 10%);
+  --card: hsl(235, 46%, 20%);
+  --card-hover: hsl(235, 45%, 30%);
+  --text-muted: hsl(236, 100%, 87%);
+  --text: hsl(0, 0%, 100%);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Rubik", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+.dashboard {
+  width: 100%;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  gap: 30px;
+}
+
+.profile-card {
+  background: var(--card);
+  border-radius: 18px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.profile-card-top {
+  background: var(--blue);
+  padding: 32px;
+  border-radius: 16px;
+}
+
+.profile-card-avatar {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  border: 3px solid #fff;
+  margin-bottom: 32px;
+}
+
+.profile-card-label {
+  color: var(--text-muted);
+  font-size: 14px;
+}
+
+.profile-card-name {
+  font-weight: 300;
+  font-size: 32px;
+  line-height: 1.2;
+}
+
+.profile-card-options {
+  padding: 24px 32px;
+}
+
+.profile-card-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.profile-card-btn {
+  background: none;
+  border: none;
+  color: var(--text-muted);
+  font-size: 16px;
+  cursor: pointer;
+  text-align: left;
+}
+
+.profile-card-btn-active,
+.profile-card:hover {
+  color: #fff;
+}
+
+/* Activities grid */
+.activities-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.card {
+  position: relative;
+  border-radius: 16px;
+  overflow: hidden;
+  background: var(--card);
+  z-index: 100;
+}
+
+.card-banner {
+  height: 45px;
+  display: flex;
+  justify-content: flex-end;
+  padding:0 18px;
+  align-items: center;
+}
+
+.card-banner img {
+  width: 60px;
+  /* transform: translateY(10px); */
+  opacity: 0.8;
+  z-index: -1;
+}
+
+.card-main {
+  background: var(--card);
+  padding: 26px;
+  border-radius: 16px;
+  margin-top: -5px;
+  transition:background .2s;
+}
+
+.card:hover .card-main{
+  background: var(--card-hover);
+}
+
+.card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 18px;
+}
+
+.card-title {
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.card-menu {
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.card-status {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.card-current {
+  font-size: 40px;
+  font-weight: 300;
+}
+
+.card-previous {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.card-work{ background: var(--work); }
+.card-play{ background: var(--play); }
+.card-study{ background: var(--study); }
+.card-exercise{ background: var(--exercise); }
+.card-social{ background: var(--social); }
+.card-self-card{ background: var(--self-care); }
+
+/* Responsive Design */
+@media (max-width: 900px) {
+  .container {
+    grid-template-columns: 1fr;
+  }
+
+  .activities-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .activities-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .profile-card {
+    text-align: left;
+  }
+}
